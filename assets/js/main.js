@@ -244,7 +244,7 @@
         status('Preview mode: the form can only send from the live website. Use the email link below to test.', 'error');
         fallback.hidden = false; return;
       }
-      const response = await fetch('https://formsubmit.co/ajax/' + recipient, {
+      const response = await fetch('https://formsubmit.co/ajax/91ef8c7c47868e158ff6234f3c1d4fa5', {
         method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify({ name: data.name, email: data.email, _replyto: data.email, _subject: '[Portfolio] ' + data.subject, topic: data.subject, message: data.message, _honey: data.website || '', _captcha: 'false' }),
         signal: AbortSignal.timeout(20000)
