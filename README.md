@@ -1,7 +1,23 @@
 # Jebastin Michael Raj: Portfolio
 
-Static portfolio (HTML, CSS, JavaScript). No build step. Hosted on GitHub Pages.
+Portfolio of a full stack .NET developer with 4+ years of experience building
+benefits-compliance platforms with C#, ASP.NET Core, SQL Server, Hangfire, and Azure.
 
-- Open `index.html` to preview locally.
-- The contact form posts to FormSubmit. On the first live submission, FormSubmit emails an activation link to the receiving address; click it once, then test again.
-- To publish: push to the repository named `<username>.github.io` and enable Pages for the main branch.
+**Live site:** https://jebastinmichaelraj.github.io
+
+## What's on the site
+- Two professional case studies (ACA360 and Medcom Portal), shown without customer data
+- Skills, experience, education, and a downloadable résumé
+- A contact form that sends messages to my email
+
+## Built with
+HTML, CSS, vanilla JavaScript. No build step. Hosted on GitHub Pages.
+The contact form uses FormSubmit.
+
+## Run locally
+1. Clone the repo.
+2. Run `python -m http.server 8000` in the folder.
+3. Open http://localhost:8000.
+
+## Contact
+jebastinmichealraj@gmail.com · [LinkedIn](https://www.linkedin.com/in/jebastin-michael-raj) · [GitHub](https://github.com/JebastinMichaelRaj)
